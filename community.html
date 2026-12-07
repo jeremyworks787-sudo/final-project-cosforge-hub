@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!--
+  Author: Jeremy Tjahjadi
+  Date: December 6, 2026
+  File: community.html
+  Description: Level 2 community page featuring peer cosplay hacks and a full
+               HTML5 form allowing visitors to submit armor or selling tips.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CosForge Hub | Community Tricks &amp; Submit a Tip</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-community">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">CosForge Hub</a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="crafting.html">Armor &amp; Crafting</a></li>
+          <li><a href="eva-guide.html">EVA Foam Guide</a></li>
+          <li><a href="pro-business.html">Pro &amp; Selling</a></li>
+          <li><a href="community.html" class="active">Community Tricks</a></li>
+          <li><a href="sitemap.html">Site Map &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Community Tricks</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Community Tricks &amp; Maker Submissions</h1>
+      <p>Cosplay grows stronger when makers share shortcuts. Browse vetted community tricks below or submit your own armor-building hack or selling strategy.</p>
+    </section>
+
+    <section class="card-grid-two" aria-labelledby="featured-tips-heading">
+      <h2 id="featured-tips-heading" class="card">Top Community Hacks This Month</h2>
+      <article class="card">
+        <h3>Hidden Magnetic Straps for Heavy Armor</h3>
+        <p>Sew neodymium magnets inside nylon webbing straps instead of relying only on Velcro. Your breastplate snaps into place in seconds without snagging costume fabric.</p>
+        <p><strong>Submitted by:</strong> Kira V. (Armor Builder)</p>
+      </article>
+      <article class="card">
+        <h3>Bundle Scrap Foam into Mini Keychain Props</h3>
+        <p>Never throw away high-density foam offcuts. Cut leftover pieces into mini weapon charms and sell them at your convention table to cover booth parking and lunch.</p>
+        <p><strong>Submitted by:</strong> Devon R. (Commission Artist)</p>
+      </article>
+    </section>
+
+    <section class="content-panel" aria-labelledby="submit-heading">
+      <h2 id="submit-heading">Submit Your Cosplay Tip or Armor Trick</h2>
+      <p>Have a faster way to sand seams, pack armor for flights, or market commissions? Complete the form below or email build photos directly to <a href="mailto:jeremy.tjahjadi@cosforgehub.example">jeremy.tjahjadi@cosforgehub.example</a>.</p>
+
+      <form class="tip-form" action="#" method="post">
+        <fieldset>
+          <legend>Maker Information</legend>
+          <div class="form-group">
+            <label for="maker-name">Cosplayer Name or Handle *</label>
+            <input type="text" id="maker-name" name="maker_name" required placeholder="e.g., NovaForge Cosplay">
+          </div>
+
+          <div class="form-group">
+            <label for="maker-email">Email Address *</label>
+            <input type="email" id="maker-email" name="maker_email" required placeholder="you@example.com">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tip Details</legend>
+          <div class="form-group">
+            <label for="tip-category">Category *</label>
+            <select id="tip-category" name="tip_category" required>
+              <option value="">-- Choose a Category --</option>
+              <option value="eva-foam">EVA Foam Armor</option>
+              <option value="worbla">Worbla &amp; Thermoplastics</option>
+              <option value="painting">Painting &amp; Weathering</option>
+              <option value="selling">Pricing &amp; Selling Commissions</option>
+              <option value="convention">Convention Travel &amp; Repair</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Recommended Skill Level</label>
+            <div class="option-row">
+              <label for="level-beginner"><input type="radio" id="level-beginner" name="skill_level" value="beginner" checked> Beginner</label>
+              <label for="level-intermediate"><input type="radio" id="level-intermediate" name="skill_level" value="intermediate"> Intermediate</label>
+              <label for="level-pro"><input type="radio" id="level-pro" name="skill_level" value="pro"> Pro / Advanced</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="tip-title">Tip Title *</label>
+            <input type="text" id="tip-title" name="tip_title" required placeholder="e.g., Smoothing Foam Seams with Kwik Seal">
+          </div>
+
+          <div class="form-group">
+            <label for="tip-body">Step-by-Step Explanation *</label>
+            <textarea id="tip-body" name="tip_body" rows="5" required placeholder="Explain the tools needed and how your trick saves time or money..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <div class="option-row">
+              <label for="credit-consent"><input type="checkbox" id="credit-consent" name="credit_consent" value="yes" required> I grant CosForge Hub permission to publish this tip with credit to my handle.</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="button-group">
+          <button type="submit" class="btn">Submit Cosplay Tip</button>
+          <button type="reset" class="btn btn-secondary">Clear Form</button>
+        </div>
+      </form>
+    </section>
+
+    <div class="back-home-bar">
+      <a href="index.html" class="btn btn-secondary">&larr; Back to Home Page</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>CosForge Hub</h2>
+          <p>Community-driven tips, tutorials, and pro cosplay strategies.</p>
+        </div>
+        <div>
+          <h2>Site Sections</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="crafting.html">Armor &amp; Crafting</a></li>
+            <li><a href="eva-guide.html">EVA Foam Guide</a></li>
+            <li><a href="pro-business.html">Pro &amp; Selling</a></li>
+            <li><a href="community.html">Community Tricks</a></li>
+            <li><a href="sitemap.html">Site Map &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p><a href="mailto:jeremy.tjahjadi@cosforgehub.example">jeremy.tjahjadi@cosforgehub.example</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CosForge Hub &mdash; Designed by Jeremy Tjahjadi</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
